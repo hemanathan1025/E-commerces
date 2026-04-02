@@ -115,13 +115,13 @@ const Navbar = () => {
                             <div className="md:flex items-center gap-8">
                                 <Link 
                                     to="/" 
-                                    className="text-sm font-medium mr-10 sm:mr-0 text-gray-700 hover:text-black transition-colors"
+                                    className="text-sm font-medium mr-6 ml-2 sm:mr-0 sm:ml-0  text-gray-700 hover:text-black transition-colors"
                                 >
                                     Home
                                 </Link>
                                 <Link 
                                     to="/shop" 
-                                    className="text-sm font-medium text-gray-700 hover:text-black transition-colors"
+                                    className="text-sm font-medium mr-6 ml-2 sm:mr-0 sm:ml-0  text-gray-700 hover:text-black transition-colors"
                                 >
                                     Shop
                                 </Link>
